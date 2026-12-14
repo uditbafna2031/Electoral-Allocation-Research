@@ -81,4 +81,5 @@ python3 test_allocation.py
 - The "Hare + bonus" method (`bonus_seat=True`) is a simplified example, not a full reconstruction of Sri Lanka's or any other country's full district-level system.
 - Example vote totals in `__main__` are preliminary test data and their exact source citation is not yet documented.
 ## AI assistance
-AI tools (Claude, Gemini) were used for code review, debugging, and git/GitHub guidance. The research design, scenarios, and interpretation are the mine.
+AI tools (Claude, Gemini) were used for code review, debugging, and git/GitHub guidance. The research design, scenarios, and interpretation are mine.
+mine.
